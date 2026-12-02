@@ -14,7 +14,7 @@
 
 - **BYREED Beauty** — Wellness Beauty Brand, live at [byreedbeauty.com](https://byreedbeauty.com)
 - **GITHUB** - Portfolio/Newsletter at [https://areedco.github.io/playground/](https://areedco.github.io/playground/)
-- 
+  
 ### Writing
 
 - **the RL Edit** — a newsletter on gentle healing, self-awareness, and soulful strategy, on [Substack](https://therledit.substack.com/)
