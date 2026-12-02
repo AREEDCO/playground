@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Reed Lockridge
+# ✦ Reed Lockridge ✦
 
 **Brand & web strategist · founder · builder**
 
@@ -13,8 +13,8 @@
 
 ### What I'm building
 
-- **BYREED Beauty** — scalp-first haircare, live at [byreedbeauty.com](https://byreedbeauty.com)
-- **Sunday Roots Beauty** — haircare brand, live at [sundayrootsbeauty.com](https://sundayrootsbeauty.com)
+- **BYREED Beauty** — Wellness Brand, live at [byreedbeauty.com](https://byreedbeauty.com)
+- **Sunday Roots Beauty** — Skincare Brand, live at [sundayrootsbeauty.com](https://sundayrootsbeauty.com)
 
 ### How I work
 
