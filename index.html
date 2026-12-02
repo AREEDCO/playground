@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>the RL Edit</title>
+<meta name="description" content="Rooted in gentle healing, deep self-awareness, and soulful strategy, the Edit is for the woman who's done running on empty." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --cream: #faf7f2;
+    --ink: #111111;
+    --muted: #6b655c;
+    --hairline: #e7e1d4;
+    --footer-bg: #f1ece1;
+    --footer-border: #e3ddce;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wordmark {
+    font-family: Anton, Inter, sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  /* ---- Top nav ---- */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  nav {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+  }
+
+  nav a {
+    font-size: 15px;
+    color: var(--ink);
+    padding-bottom: 6px;
+  }
+
+  nav a.active {
+    border-bottom: 2px solid var(--ink);
+    font-weight: 600;
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .icon-btn {
+    width: 20px;
+    height: 20px;
+    display: inline-flex;
+    opacity: 0.8;
+  }
+
+  .subscribe-btn {
+    background: var(--ink);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+  }
+
+  .signin-link {
+    font-size: 14px;
+    color: var(--ink);
+  }
+
+  /* ---- Hero ---- */
+  .hero {
+    text-align: center;
+    padding: 90px 20px;
+  }
+
+  .hero h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 500;
+    color: #9a9387;
+  }
+
+  /* ---- Mid section ---- */
+  .mid {
+    border-top: 1px solid var(--hairline);
+    padding: 56px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .mid-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .mid h2 {
+    font-family: Anton, Inter, sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    margin: 0 0 14px;
+  }
+
+  .mid p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #3a352e;
+    margin: 0 0 18px;
+    max-width: 46ch;
+  }
+
+  .mid-links {
+    display: flex;
+    gap: 20px;
+  }
+
+  .mid-links a {
+    font-size: 14px;
+    text-decoration: underline;
+    color: #3a352e;
+  }
+
+  .subscribe-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .subscribe-form input {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--hairline);
+    background: #fff;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--muted);
+  }
+
+  .subscribe-form button {
+    background: var(--ink);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .socials {
+    display: flex;
+    gap: 16px;
+  }
+
+  .socials a {
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    opacity: 0.85;
+  }
+
+  /* ---- Center wordmark ---- */
+  .center-mark {
+    text-align: center;
+    padding: 36px 20px 48px;
+  }
+
+  .center-mark .wordmark {
+    font-size: 22px;
+  }
+
+  /* ---- Footer bar ---- */
+  footer {
+    background: var(--footer-bg);
+    border-top: 1px solid var(--footer-border);
+    padding: 18px 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  footer a {
+    text-decoration: underline;
+  }
+
+  footer .sep {
+    margin: 0 8px;
+  }
+
+  @media (max-width: 720px) {
+    header { flex-wrap: wrap; gap: 14px; padding: 18px 20px; }
+    nav { gap: 16px; order: 3; width: 100%; justify-content: center; }
+    .mid-grid { grid-template-columns: 1fr; }
+    .mid { padding: 40px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo wordmark" href="https://therledit.substack.com/">the RL Edit</a>
+  <nav>
+    <a href="https://therledit.substack.com/" class="active">Home</a>
+    <a href="https://therledit.substack.com/notes">Notes</a>
+    <a href="https://therledit.substack.com/archive">Archive</a>
+    <a href="https://therledit.substack.com/about">About</a>
+  </nav>
+  <div class="header-right">
+    <span class="icon-btn" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </span>
+    <span class="icon-btn" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 21h14"/></svg>
+    </span>
+    <a class="subscribe-btn" href="https://therledit.substack.com/">Subscribe</a>
+    <a class="signin-link" href="https://therledit.substack.com/">Sign in</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Coming Soon</h1>
+</section>
+
+<section class="mid">
+  <div class="mid-grid">
+    <div>
+      <h2 class="wordmark">the RL Edit</h2>
+      <p>Rooted in gentle healing, deep self-awareness, and soulful strategy, the Edit is for the woman who's done running on empty.</p>
+      <div class="mid-links">
+        <a href="https://therledit.substack.com/about">About</a>
+        <a href="https://therledit.substack.com/archive">Archive</a>
+      </div>
+    </div>
+    <div>
+      <form class="subscribe-form" action="https://therledit.substack.com/" method="get" target="_blank">
+        <input type="email" placeholder="Type your email..." aria-label="Email" />
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="socials">
+        <a href="https://instagram.com/reedlockridge" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+        </a>
+        <a href="https://therledit.substack.com/" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c0 2.5 2 4.5 4.5 4.5V11c-1.7 0-3.2-.6-4.5-1.5"/></svg>
+        </a>
+        <a href="https://therledit.substack.com/" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9.5l4 2.5-4 2.5z" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="center-mark">
+  <span class="wordmark">the RL Edit</span>
+</div>
+
+<footer>
+  © 2026 Ink and Sealed
+  <span class="sep">·</span>
+  <a href="https://substack.com/privacy">Privacy</a>
+  <span class="sep">·</span>
+  <a href="https://substack.com/tos">Terms</a>
+  <span class="sep">·</span>
+  <a href="https://substack.com/ccpa#personal-data-collected">Collection notice</a>
+</footer>
+
+</body>
+</html>
