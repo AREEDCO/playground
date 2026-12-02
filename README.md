@@ -13,9 +13,8 @@
 
 ### What I'm building
 
-- **BYREED Beauty** — Wellness Brand, live at [byreedbeauty.com](https://byreedbeauty.com)
-- **Sunday Roots Beauty** — Skincare Brand, live at [sundayrootsbeauty.com](https://sundayrootsbeauty.com)
-
+- **BYREED Beauty** — Wellness Beauty Brand, live at [byreedbeauty.com](https://byreedbeauty.com)
+- 
 ### How I work
 
 Strategy first, design second, code third — but always shipped by hand.
