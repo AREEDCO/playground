@@ -4,8 +4,7 @@
 
 **Brand & web strategist · founder · builder**
 
-[![BYREED Beauty](https://img.shields.io/badge/byreedbeauty.com-1A1714?style=flat-square)](https://byreedbeauty.com)uty.com)
-
+[![BYREED Beauty](https://img.shields.io/badge/byreedbeauty.com-1A1714?style=flat-square)](https://byreedbeauty.com)
 </div>
 
 ---
