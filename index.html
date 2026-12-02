@@ -132,6 +132,49 @@
     color: #fff;
   }
 
+  /* ---- Workflow section ---- */
+  .workflow {
+    border-top: 1px solid var(--hairline);
+    padding: 48px 20px;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .workflow .eyebrow {
+    margin: 0 0 20px;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #9a9387;
+  }
+
+  .workflow-card {
+    display: block;
+    border: 1.5px solid var(--ink);
+    border-radius: 16px;
+    padding: 28px 32px;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .workflow-card:hover {
+    background: var(--ink);
+    color: #fff;
+  }
+
+  .workflow-card-title {
+    display: block;
+    font-size: 26px;
+    margin-bottom: 8px;
+  }
+
+  .workflow-card-desc {
+    display: block;
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.75;
+  }
+
   /* ---- Mid section ---- */
   .mid {
     border-top: 1px solid var(--hairline);
@@ -277,8 +320,15 @@
     <a href="https://byreedbeauty.com">BYREED Beauty</a>
     <a href="https://sundayrootsbeauty.com">Sunday Roots Beauty</a>
     <a href="https://therledit.substack.com/">the RL Edit</a>
-    <a href="https://ooo.inkandsealed.com">OOOTC</a>
   </div>
+</section>
+
+<section class="workflow">
+  <p class="eyebrow">Automation &middot; Workflow</p>
+  <a class="workflow-card" href="https://ooo.inkandsealed.com">
+    <span class="workflow-card-title wordmark">OOOTC</span>
+    <span class="workflow-card-desc">Live conviction dashboard — dual gauges, bear/median/bull graph sim, probability ridge.</span>
+  </a>
 </section>
 
 <section class="mid">
