@@ -102,11 +102,34 @@
     padding: 90px 20px;
   }
 
-  .hero h1 {
-    margin: 0;
-    font-size: 28px;
-    font-weight: 500;
+  .hero .eyebrow {
+    margin: 0 0 24px;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     color: #9a9387;
+  }
+
+  .hub-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hub-links a {
+    display: inline-block;
+    padding: 14px 26px;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  .hub-links a:hover {
+    background: var(--ink);
+    color: #fff;
   }
 
   /* ---- Mid section ---- */
@@ -249,7 +272,12 @@
 </header>
 
 <section class="hero">
-  <h1>Coming Soon</h1>
+  <p class="eyebrow">Elsewhere</p>
+  <div class="hub-links">
+    <a href="https://byreedbeauty.com">BYREED Beauty</a>
+    <a href="https://sundayrootsbeauty.com">Sunday Roots Beauty</a>
+    <a href="https://therledit.substack.com/">the RL Edit</a>
+  </div>
 </section>
 
 <section class="mid">
