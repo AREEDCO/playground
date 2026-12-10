@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>the RL Edit</title>
-<meta name="description" content="Rooted in gentle healing, deep self-awareness, and soulful strategy, the Edit is for the woman who's done running on empty." />
+<meta name="description" content="Curated home organizing and lifestyle styling — closet, pantry and vanity edits, styling notes, and the everyday systems that make room for the life you love." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -130,6 +130,177 @@
   .hub-links a:hover {
     background: var(--ink);
     color: #fff;
+  }
+
+  /* ---- Bookshelf ---- */
+  .shelf-section {
+    border-top: 1px solid var(--hairline);
+    padding: 48px 20px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .shelf-section .eyebrow {
+    margin: 0 0 28px;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #9a9387;
+  }
+
+  .shelf-scroll {
+    overflow-x: auto;
+    overflow-y: visible;
+    padding-top: 34px;
+    padding-bottom: 14px;
+    scrollbar-width: thin;
+  }
+
+  .shelf {
+    display: flex;
+    align-items: flex-end;
+    justify-content: safe center;
+    gap: 5px;
+    min-width: max-content;
+    height: 300px;
+    padding: 0 18px;
+    margin: 0 auto;
+    border-bottom: 12px solid #d8ccb4;
+    box-shadow: 0 10px 0 -4px #c4b697;
+    position: relative;
+  }
+
+  .book {
+    --w: 52px;
+    --h: 240px;
+    --bg: #d8342b;
+    --fg: #fff;
+    --band: rgba(255, 255, 255, 0.85);
+    flex: none;
+    width: var(--w);
+    height: var(--h);
+    background: var(--bg);
+    color: var(--fg);
+    border-radius: 4px 4px 2px 2px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0 12px;
+    transform-origin: 50% 100%;
+    transition: transform 0.45s cubic-bezier(0.22, 0.9, 0.3, 1), box-shadow 0.45s ease;
+    box-shadow:
+      inset 4px 0 0 rgba(255, 255, 255, 0.16),
+      inset -5px 0 0 rgba(0, 0, 0, 0.12),
+      0 1px 0 rgba(0, 0, 0, 0.08);
+    cursor: default;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a.book { cursor: pointer; }
+
+  .book::before,
+  .book::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--band);
+    opacity: 0.55;
+  }
+  .book::before { top: 8px; }
+  .book::after { bottom: 30px; }
+
+  .book .spine-title {
+    writing-mode: vertical-rl;
+    font-family: Anton, Inter, sans-serif;
+    font-size: var(--fs, 22px);
+    line-height: 1;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .book .spine-sub {
+    writing-mode: vertical-rl;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.8;
+    white-space: nowrap;
+    margin-top: 6px;
+  }
+
+  .book .spine-top { display: flex; flex-direction: column; align-items: center; max-height: calc(var(--h) - 62px); overflow: hidden; }
+
+  .book .spine-mark {
+    font-size: 13px;
+    line-height: 1;
+    opacity: 0.85;
+  }
+
+  .book:hover,
+  .book:focus-visible,
+  .book.is-active {
+    transform: translateY(-26px) rotate(-2.5deg);
+    box-shadow:
+      inset 4px 0 0 rgba(255, 255, 255, 0.16),
+      inset -5px 0 0 rgba(0, 0, 0, 0.12),
+      8px 14px 18px -8px rgba(40, 30, 10, 0.35);
+    z-index: 2;
+  }
+
+  .book:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
+  .shelf-caption {
+    min-height: 118px;
+    max-width: 560px;
+    margin: 26px auto 0;
+  }
+
+  .shelf-caption .cap-kind {
+    margin: 0 0 6px;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #9a9387;
+  }
+
+  .shelf-caption .cap-title {
+    font-family: Anton, Inter, sans-serif;
+    font-size: 28px;
+    margin: 0 0 8px;
+  }
+
+  .shelf-caption .cap-desc {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #3a352e;
+    margin: 0;
+  }
+
+  .shelf-caption .cap-hint {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  .shelf-caption.swap { animation: capIn 0.35s ease; }
+  @keyframes capIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .book { transition: none; }
+    .shelf-caption.swap { animation: none; }
   }
 
   /* ---- Workflow section ---- */
@@ -320,8 +491,121 @@
     <a href="https://byreedbeauty.com">BYREED Beauty</a>
     <a href="https://sundayrootsbeauty.com">Sunday Roots Beauty</a>
     <a href="https://therledit.substack.com/">the RL Edit</a>
+    <a href="https://www.reedlockridge.com">reedlockridge.com</a>
   </div>
 </section>
+
+<section class="shelf-section" aria-labelledby="shelf-h">
+  <p class="eyebrow" id="shelf-h">The Shelf</p>
+  <div class="shelf-scroll">
+    <div class="shelf" id="shelf"></div>
+  </div>
+  <div class="shelf-caption" id="shelf-caption" aria-live="polite">
+    <p class="cap-kind">Browse the spines</p>
+    <p class="cap-title">Pick a book</p>
+    <p class="cap-desc">Hover a spine to read the jacket. Click to open it.</p>
+  </div>
+</section>
+
+<script>
+(function () {
+  // Real projects link out; airport-code books are shelf fillers (not links).
+  var books = [
+    { code: "DFW", city: "Dallas / Fort Worth", w: 46, h: 250, bg: "#e0457b", fg: "#fff" },
+    { title: "BYREED Beauty", sub: "", kind: "Wellness beauty · Shopify", url: "https://byreedbeauty.com",
+      desc: "A wellness beauty brand and full Shopify storefront, built on a custom theme.", w: 62, h: 272, bg: "#1a1714", fg: "#d8b878", fs: 24 },
+    { code: "ATL", city: "Atlanta", w: 42, h: 236, bg: "#d8342b", fg: "#fff" },
+    { code: "BNA", city: "Nashville", w: 50, h: 200, bg: "#b9a6d9", fg: "#3b2a6b" },
+    { title: "Sunday Roots", sub: "", kind: "Haircare brand", url: "https://sundayrootsbeauty.com",
+      desc: "A haircare brand built on slow Sunday rituals, with a live launch site and waitlist signup.", w: 58, h: 256, bg: "#8cc63f", fg: "#1f3a12", fs: 23 },
+    { code: "AUS", city: "Austin", w: 40, h: 222, bg: "#f4c430", fg: "#1a1a1a" },
+    { title: "THE RL Edit", sub: "Home Studio", kind: "Home organization studio · Live", url: "https://www.reedlockridge.com",
+      desc: "A boutique home organization and lifestyle styling studio, editing closets, pantries and personal spaces across Arlington and Fort Worth.",
+      w: 66, h: 282, bg: "#f6efe2", fg: "#111", fs: 23, band: "#111" },
+    { code: "LAX", city: "Los Angeles", w: 48, h: 244, bg: "#f28c28", fg: "#fff7d6" },
+    { code: "NYC", city: "New York", w: 44, h: 208, bg: "#1f3f8f", fg: "#fff" },
+    { title: "the RL Edit", sub: "Newsletter", kind: "Newsletter · Substack", url: "https://therledit.substack.com/",
+      desc: "Curated home organizing and lifestyle styling: closet, pantry and vanity edits, styling notes, and the everyday systems that make room for the life you love.",
+      w: 54, h: 262, bg: "#f2a7bf", fg: "#5a1230", fs: 21 },
+    { code: "LON", city: "London", w: 40, h: 228, bg: "#bcd6ef", fg: "#1f3f8f" },
+    { code: "MIA", city: "Miami", w: 46, h: 196, bg: "#f6efe2", fg: "#d8342b", band: "#d8342b" },
+    { title: "OOOTC", sub: "Dashboard", kind: "Automation · Workflow", url: "https://ooo.inkandsealed.com",
+      desc: "Live conviction dashboard: dual gauges, bear/median/bull graph sim, probability ridge.", w: 56, h: 262, bg: "#151515", fg: "#fff", fs: 26 },
+    { code: "ORD", city: "Chicago", w: 42, h: 218, bg: "#bcd6ef", fg: "#1f3f8f" },
+    { code: "PAR", city: "Paris", w: 50, h: 240, bg: "#d8342b", fg: "#f6efe2" },
+    { code: "JFK", city: "New York", w: 44, h: 204, bg: "#f2a7bf", fg: "#fff" },
+    { code: "LAS", city: "Las Vegas", w: 48, h: 230, bg: "#f4c430", fg: "#2e6b1f" }
+  ];
+
+  var shelf = document.getElementById("shelf");
+  var cap = document.getElementById("shelf-caption");
+  var defaultCap = cap.innerHTML;
+  var active = null;
+
+  function esc(t) { var d = document.createElement("div"); d.textContent = t; return d.innerHTML; }
+
+  function show(b) {
+    var html;
+    if (b.url) {
+      html = '<p class="cap-kind">' + esc(b.kind) + '</p>' +
+             '<p class="cap-title">' + esc(b.title) + '</p>' +
+             '<p class="cap-desc">' + esc(b.desc) + '</p>' +
+             '<a class="cap-hint" href="' + b.url + '" target="_blank" rel="noopener">Open ' + esc(b.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")) + ' ↗</a>';
+    } else {
+      html = '<p class="cap-kind">Gate ' + esc(b.code) + ' · ' + esc(b.city) + '</p>' +
+             '<p class="cap-title">' + esc(b.code) + '</p>' +
+             '<p class="cap-desc">Shelf space held for the next project. Boarding soon.</p>';
+    }
+    cap.innerHTML = html;
+    cap.classList.remove("swap"); void cap.offsetWidth; cap.classList.add("swap");
+  }
+
+  function setActive(el, b) {
+    if (active && active !== el) active.classList.remove("is-active");
+    active = el;
+    if (el) { el.classList.add("is-active"); show(b); }
+    else { cap.innerHTML = defaultCap; }
+  }
+
+  books.forEach(function (b) {
+    var el = document.createElement(b.url ? "a" : "div");
+    el.className = "book";
+    if (b.url) {
+      el.href = b.url; el.target = "_blank"; el.rel = "noopener";
+      el.setAttribute("aria-label", b.title + " — " + b.desc + " (opens in a new tab)");
+    } else {
+      el.tabIndex = 0;
+      el.setAttribute("aria-label", b.code + ", " + b.city + " — shelf filler");
+    }
+    el.style.setProperty("--w", b.w + "px");
+    el.style.setProperty("--h", b.h + "px");
+    el.style.setProperty("--bg", b.bg);
+    el.style.setProperty("--fg", b.fg);
+    if (b.band) el.style.setProperty("--band", b.band);
+    if (b.fs) el.style.setProperty("--fs", b.fs + "px");
+    var title = b.url ? b.title : b.code;
+    var sub = b.url ? b.sub : b.city;
+    el.innerHTML = '<span class="spine-top"><span class="spine-title">' + esc(title) + '</span>' +
+                   (sub ? '<span class="spine-sub">' + esc(sub) + '</span>' : '') + '</span>' +
+                   '<span class="spine-mark" aria-hidden="true">' + (b.url ? "✦" : "✈") + '</span>';
+
+    el.addEventListener("mouseenter", function () { setActive(el, b); });
+    el.addEventListener("focus", function () { setActive(el, b); });
+    // Touch: first tap pulls the book out and shows its jacket; second tap opens it.
+    el.addEventListener("pointerdown", function (e) { el._touch = e.pointerType === "touch"; });
+    el.addEventListener("click", function (e) {
+      if (el._touch && b.url && active !== el) { e.preventDefault(); }
+      setActive(el, b);
+    });
+    shelf.appendChild(el);
+  });
+
+  shelf.addEventListener("mouseleave", function () {
+    // Slide the book back in, but keep its jacket text up so the link below stays reachable.
+    if (active && document.activeElement !== active) { active.classList.remove("is-active"); active = null; }
+  });
+})();
+</script>
 
 <section class="workflow">
   <p class="eyebrow">Automation &middot; Workflow</p>
@@ -335,7 +619,7 @@
   <div class="mid-grid">
     <div>
       <h2 class="wordmark">the RL Edit</h2>
-      <p>Rooted in gentle healing, deep self-awareness, and soulful strategy, the Edit is for the woman who's done running on empty.</p>
+      <p>Curated home organizing and lifestyle styling — closet, pantry and vanity edits, styling notes, and the everyday systems that make room for the life you love.</p>
       <div class="mid-links">
         <a href="https://therledit.substack.com/about">About</a>
         <a href="https://therledit.substack.com/archive">Archive</a>
