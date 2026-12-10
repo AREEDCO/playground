@@ -222,7 +222,7 @@
     line-height: 1;
     letter-spacing: 0.03em;
     text-transform: uppercase;
-    white-space: nowrap;
+    white-space: pre;
   }
 
   .book .spine-sub {
@@ -525,9 +525,9 @@
     { title: "THE RL Edit", sub: "Home Studio", sub2: "Organizing + Styling", kind: "Home organization studio · Live", url: "https://www.reedlockridge.com",
       desc: "A boutique home organization and lifestyle styling studio, editing closets, pantries and personal spaces across Arlington and Fort Worth.",
       w: 66, h: 282, bg: "#f6efe2", fg: "#111", fs: 23, band: "#111" },
-    { title: "Modern Calligraphy", sub: "", kind: "Calligraphy · THE RL Edit", url: "https://www.reedlockridge.com",
+    { title: "Modern Calligraphy", spine: "Modern\nCalligraphy", sub: "", kind: "Calligraphy · THE RL Edit", url: "https://www.reedlockridge.com",
       desc: "Modern calligraphy and hand lettering from THE RL Edit.",
-      w: 52, h: 276, bg: "#85ced1", fg: "#16474a", fs: 18 }, // Pantone 14-4812 Aqua Splash (2027 Color of the Year)
+      w: 60, h: 276, bg: "#85ced1", fg: "#16474a", fs: 21 }, // Pantone 14-4812 Aqua Splash (2027 Color of the Year)
     { code: "LAX", city: "Los Angeles", w: 48, h: 244, bg: "#f28c28", fg: "#fff7d6" },
     { code: "NYC", city: "New York", w: 44, h: 208, bg: "#1f3f8f", fg: "#fff" },
     { title: "the RL Edit", sub: "Newsletter", kind: "Newsletter · Substack", url: "https://therledit.substack.com/",
@@ -589,7 +589,7 @@
     el.style.setProperty("--fg", b.fg);
     if (b.band) el.style.setProperty("--band", b.band);
     if (b.fs) el.style.setProperty("--fs", b.fs + "px");
-    var title = b.url ? b.title : b.code;
+    var title = b.url ? (b.spine || b.title) : b.code;
     var sub = b.url ? b.sub : (b.city.toLowerCase() === b.code.toLowerCase() ? "" : b.city);
     el.innerHTML = '<span class="spine-top' + (b.sub2 ? ' side' : '') + '"><span class="spine-title">' + esc(title) + '</span>' +
                    (b.sub2 ? '<span class="spine-subs"><span class="spine-sub">' + esc(sub) + '</span><span class="spine-sub">' + esc(b.sub2) + '</span></span>'
