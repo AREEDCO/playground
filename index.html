@@ -535,8 +535,8 @@
       w: 54, h: 262, bg: "#f2a7bf", fg: "#5a1230", fs: 21 },
     { code: "CDG", city: "Paris", w: 40, h: 228, bg: "#bcd6ef", fg: "#1f3f8f" },
     { code: "MIA", city: "Miami", w: 46, h: 196, bg: "#f6efe2", fg: "#d8342b", band: "#d8342b" },
-    { title: "OOOTC", sub: "Trading GC/NQ", sub2: "Dashboard", kind: "Automation · Workflow", url: "https://ooo.inkandsealed.com",
-      desc: "Live conviction dashboard: dual gauges, bear/median/bull graph sim, probability ridge.", w: 64, h: 262, bg: "#151515", fg: "#fff", fs: 26 },
+    { title: "OOOTC", sub: "Trading GC/NQ Dashboard", side: true, kind: "Automation · Workflow", url: "https://ooo.inkandsealed.com",
+      desc: "Live conviction dashboard: dual gauges, bear/median/bull graph sim, probability ridge.", w: 56, h: 262, bg: "#151515", fg: "#fff", fs: 26 },
     { code: "Chicago", city: "Chicago", w: 42, h: 218, bg: "#bcd6ef", fg: "#1f3f8f" },
     { code: "PAR", city: "Paris", w: 50, h: 240, bg: "#d8342b", fg: "#f6efe2" },
     { code: "JFK", city: "New York", w: 44, h: 204, bg: "#f2a7bf", fg: "#fff" },
@@ -591,8 +591,8 @@
     if (b.fs) el.style.setProperty("--fs", b.fs + "px");
     var title = b.url ? (b.spine || b.title) : b.code;
     var sub = b.url ? b.sub : (b.city.toLowerCase() === b.code.toLowerCase() ? "" : b.city);
-    el.innerHTML = '<span class="spine-top' + (b.sub2 ? ' side' : '') + '"><span class="spine-title">' + esc(title) + '</span>' +
-                   (b.sub2 ? '<span class="spine-subs"><span class="spine-sub">' + esc(sub) + '</span><span class="spine-sub">' + esc(b.sub2) + '</span></span>'
+    el.innerHTML = '<span class="spine-top' + (b.sub2 || b.side ? ' side' : '') + '"><span class="spine-title">' + esc(title) + '</span>' +
+                   (b.sub2 || b.side ? '<span class="spine-subs"><span class="spine-sub">' + esc(sub) + '</span>' + (b.sub2 ? '<span class="spine-sub">' + esc(b.sub2) + '</span>' : '') + '</span>'
                           : (sub ? '<span class="spine-sub">' + esc(sub) + '</span>' : '')) + '</span>' +
                    '<span class="spine-mark" aria-hidden="true">' + (b.url ? "✦" : "✈") + '</span>';
 
